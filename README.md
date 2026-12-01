@@ -2,7 +2,7 @@
 
 # TechCamp Editor
 
-[![Aktuelle Version: 0.0.44](https://img.shields.io/badge/Aktuelle%20Version-0.0.44-71858a?style=flat-square)](https://github.com/KannegiesserTechCamp/Dryer/releases/download/0.0.44/TechCamp-Editor-setup-0.0.44.zip)
+[![Aktuelle Version](https://img.shields.io/github/v/release/KannegiesserTechCamp/Dryer?label=Aktuelle%20Version&color=71858a&style=flat-square)](https://github.com/KannegiesserTechCamp/Dryer/releases/latest)
 
 Mit dem TechCamp Editor erstellst du Programme für den Kannegiesser-Trockner, indem du visuelle Blöcke zusammenstellst. Der Editor generiert daraus automatisch den passenden Python-Code, den du ansehen und direkt an den Trockner senden kannst.
 
@@ -23,7 +23,7 @@ Mit dem TechCamp Editor erstellst du Programme für den Kannegiesser-Trockner, i
 
 ## Installation
 
-1. Lade die aktuelle Installationsdatei auf der [Release-Seite](https://github.com/KannegiesserTechCamp/Dryer/releases/download/0.0.44/TechCamp-Editor-setup-0.0.44.zip) herunter.
+1. Öffne die [aktuelle Release-Seite](https://github.com/KannegiesserTechCamp/Dryer/releases/latest) und lade dort die neueste Installationsdatei herunter.
 2. Führe `TechCamp Editor-x.x.x Setup.exe` aus.
 3. Folge den Installationshinweisen. Der Editor wird installiert und anschließend gestartet.
 
