@@ -73,7 +73,7 @@ In dieser Anleitung werden wir Schritt für Schritt durch den Prozess der Einric
 Das Tool `mpremote` wird benötigt, um die Python-Dateien auf den ESP32 zu übertragen. Installiere es mit:
 
 ```powershell
-pip install mpremote
+   py -m pip install mpremote
 ```
 
 ### MicroPython-Firmware auf den ESP32 flashen
